@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+artifacts/
+
+tools/RyzenMasterMonitoringDLLRepo/
+tools/SensorProbe/bin/
+tools/SensorProbe/obj/
+tools/amd-ryzen-master-monitoring-sdk_3.0.1.4971.exe
